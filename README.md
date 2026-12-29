@@ -1,6 +1,6 @@
-# Hey, I'm Abdul Muqtadir
+# Hey, I'm Shaikh Abdul Muqtadir
 
-**Full-Stack & AI Engineer** — building autonomous agents, MicroVM sandboxes, and software that thinks.
+**I build software that builds software.** Autonomous agents, Firecracker sandboxes, coding harnesses & fast full-stack systems.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdul-muqtadir-3855a214b/)
 [![Email](https://img.shields.io/badge/Email-abdulmuqtadir6721%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:abdulmuqtadir6721@gmail.com)
@@ -10,7 +10,7 @@
 
 ### About
 
-I live at the intersection of full-stack engineering and agentic AI turning ambitious ideas into fast, reliable systems. Mostly obsessing over coding harnesses, multi-agent orchestration, isolated sandboxes, and developer tools that make building software feel effortless.
+I live at the intersection of full-stack engineering and agentic AI — turning ambitious ideas into fast, reliable systems. Mostly obsessing over coding harnesses, multi-agent orchestration, isolated sandboxes, and developer tools that make building software feel effortless.
 
 ---
 
