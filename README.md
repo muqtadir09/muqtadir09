@@ -10,7 +10,7 @@
 
 ### About
 
-I live at the intersection of full-stack engineering and agentic AI — turning ambitious ideas into fast, reliable systems. Mostly obsessing over coding harnesses, multi-agent orchestration, isolated sandboxes, and developer tools that make building software feel effortless.
+I live at the intersection of full-stack engineering and agentic AI turning ambitious ideas into fast, reliable systems. Mostly obsessing over coding harnesses, multi-agent orchestration, isolated sandboxes, and developer tools that make building software feel effortless.
 
 ---
 
