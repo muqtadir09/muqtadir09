@@ -1,4 +1,4 @@
-# Hey, I'm Shaikh Abdul Muqtadir
+# Hey, I'm Abdul Muqtadir
 
 **I build software that builds software.** Autonomous agents, Firecracker sandboxes, coding harnesses & fast full-stack systems.
 
@@ -10,7 +10,7 @@
 
 ### About
 
-I live at the intersection of full-stack engineering and agentic AI — turning ambitious ideas into fast, reliable systems. Mostly obsessing over coding harnesses, multi-agent orchestration, isolated sandboxes, and developer tools that make building software feel effortless.
+I'm a Full-Stack & AI Engineer from New Delhi who loves turning hard ideas into clean, reliable software. Most days you'll find me working on agentic workflows, coding harnesses, isolated sandboxes, and modern web apps — always chasing tools that make engineering smarter, faster, and a little more effortless.
 
 ---
 
