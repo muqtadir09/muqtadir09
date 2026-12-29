@@ -1,4 +1,4 @@
-# Hey, I'm Shaikh Abdul Muqtadir
+# Hey, I'm Abdul Muqtadir
 
 **Full-Stack & AI Engineer** — building autonomous agents, MicroVM sandboxes, and software that thinks.
 
