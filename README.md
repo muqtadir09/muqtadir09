@@ -10,7 +10,7 @@
 
 ### About
 
-I'm a Full-Stack & AI Engineer from New Delhi who loves turning hard, open-ended ideas into clean, reliable software. Most days you'll find me working at the intersection of modern web applications and agentic AI — building coding harnesses, multi-agent workflows, isolated execution sandboxes, and the interfaces that make them feel effortless to use.
+I'm a Full-Stack & AI Engineer from New Delhi who loves turning hard, open-ended ideas into clean, reliable software. Most days you'll find me working at the intersection of modern web applications and agentic AI building coding harnesses, multi-agent workflows, isolated execution sandboxes, and the interfaces that make them feel effortless to use.
 
 I'm driven by a systems mindset. Whether it's designing a real-time streaming UI, wiring up a gRPC bridge into a sandboxed runtime, or hardening an inference pipeline against drift and bad inputs, I care about the craft underneath the surface — software that's fast, predictable, and genuinely enjoyable to work with.
 
@@ -57,10 +57,3 @@ I'm driven by a systems mindset. Whether it's designing a real-time streaming UI
 
 ---
 
-### Connect
-
-Always happy to talk shop about AI agents, developer tools, distributed/sandboxed systems, or interesting engineering problems. Reach out anytime:
-
-- **LinkedIn:** [abdul-muqtadir-3855a214b](https://www.linkedin.com/in/abdul-muqtadir-3855a214b/)
-- **Email:** [abdulmuqtadir6721@gmail.com](mailto:abdulmuqtadir6721@gmail.com)
-- **GitHub:** [@muqtadir09](https://github.com/muqtadir09)
